@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUZO | Submit Activity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>GUZO</h1>
+        <p>Student Growth Record Platform</p>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>Submit New Activity</h2>
+            <p>Record your achievements and experiences.</p>
+        </section>
+
+        <section class="recent-activities">
+
+            <form id="activityForm">
+
+                <label for="category">Activity Category</label>
+                <select id="category" required>
+                    <option value="">Select a category</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Leadership">Leadership</option>
+                    <option value="Community Service">Community Service</option>
+                    <option value="Sports">Sports</option>
+                    <option value="Arts and Culture">Arts and Culture</option>
+                    <option value="Training and Certification">Training and Certification</option>
+                    <option value="Competition and Awards">Competition and Awards</option>
+                    <option value="Research and Innovation">Research and Innovation</option>
+                </select>
+
+                <label for="title">Activity Title</label>
+                <input type="text" id="title"
+                       placeholder="Enter activity title" required>
+
+                <label for="description">Description</label>
+                <textarea id="description"
+                          placeholder="Describe your activity"
+                          rows="5" required></textarea>
+
+                <label for="activityDate">Activity Date</label>
+                <input type="date" id="activityDate" required>
+
+                <label for="skills">Skills Gained</label>
+                <input type="text" id="skills"
+                       placeholder="e.g. Communication, Leadership">
+
+                <label for="evidence">Upload Evidence</label>
+                <input
+    type="file"
+    id="evidence"
+    name="evidence"
+    accept=".pdf,.jpg,.jpeg,.png"
+>
+<small>Accepted formats: PDF, JPG, JPEG, PNG. Maximum size: 5 MB.</small>
+
+                <button type="submit">Submit Activity</button>
+
+                <button type="button" id="saveDraftButton">
+                    Save as Draft
+                </button>
+
+                <p id="activityMessage"></p>
+
+            </form>
+
+            <button type="button"
+                    onclick="window.location.href='/dashboard.html'">
+                Back to Dashboard
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GUZO &copy; 2026 | Student Growth Record Platform</p>
+    </footer>
+<script src="submit-activity.js"></script>
+</body>
+</html>

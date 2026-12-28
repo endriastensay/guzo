@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUZO | My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>GUZO</h1>
+        <p>Student Growth Record Platform</p>
+
+        <button onclick="window.location.href='/dashboard.html'">
+            Back to Dashboard
+        </button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>My Profile</h2>
+            <p>View and manage your personal account information.</p>
+        </section>
+
+        <section class="profile-information-section">
+            <div id="profileDetails">
+                <p>Loading profile...</p>
+            </div>
+        </section>
+
+        <section class="profile-sharing">
+            <h2>Share My Profile</h2>
+            <p>
+                Generate a link to share your approved achievements with others.
+            </p>
+
+            <div class="sharing-actions">
+                <button id="shareProfileBtn">Generate Share Link</button>
+                <button id="revokeShareBtn">Revoke Sharing Links</button>
+            </div>
+
+            <div id="shareLinkResult"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GUZO &copy; 2026 | Student Growth Record Platform</p>
+    </footer>
+
+    <script src="profile.js"></script>
+
+</body>
+</html>

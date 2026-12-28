@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUZO | Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+    <h1>GUZO</h1>
+    <p>Student Growth Record Platform</p>
+    <button id="logoutButton" type="button">Logout</button>
+  </header>
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>Welcome, <span id="studentName">Student</span>!</h2>
+            <p>Your journey, your achievements, your growth.</p>
+        </section>
+
+        <section class="dashboard-summary">
+            <div class="summary-card">
+                <h3>Total Activities</h3>
+                <p>0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Pending Activities</h3>
+                <p>0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Approved Activities</h3>
+                <p>0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Rejected Activities</h3>
+                <p>0</p>
+            </div>
+        </section>
+
+        <section class="dashboard-actions">
+            <h2>Quick Actions</h2>
+
+            <div class="action-buttons">
+                <button type="button" onclick="window.location.href='/submit-activity.html'">
+                    Submit New Activity
+                </button>
+                <button type="button" onclick="window.location.href='/timeline.html'">
+                  View My Timeline
+                </button>
+                <button type="button" onclick="window.location.href='/skill-map.html'">
+    View My Skill Map
+</button>
+                <button onclick="window.location.href='/profile.html'">
+    My Profile
+</button>
+            </div>
+        </section>
+        <section class="my-activities">
+    <h2>My Submitted Activities</h2>
+
+    <div id="myActivitiesList">
+        <p>Loading your activities...</p>
+    </div>
+</section>
+        <section class="recent-activities">
+            <h2>Recent Approved Activities</h2>
+
+            <p class="empty-message">
+                No approved activities yet.
+                Your approved activities will appear here.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GUZO &copy; 2026 | Student Growth Record Platform</p>
+    </footer>
+     <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUZO | Administrator Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>GUZO</h1>
+        <p>Administrator Dashboard</p>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>Welcome, Administrator!</h2>
+            <p>Manage users and monitor the GUZO platform.</p>
+        </section>
+
+        <section class="summary-cards">
+
+            <div class="summary-card">
+                <h3>Total Users</h3>
+                <p id="totalUsers">Loading...</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Students</h3>
+                <p id="totalStudents">Loading...</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Verifiers</h3>
+                <p id="totalVerifiers">Loading...</p>
+            </div>
+
+        </section>
+
+        <!-- User Management -->
+        <section class="recent-activities">
+            <h2>User Management</h2>
+
+            <div id="userList">
+                <p>Loading users...</p>
+            </div>
+        </section>
+
+        <!-- Category Management -->
+        <section class="recent-activities">
+            <h2>Category Management</h2>
+
+            <form id="categoryForm">
+                <label for="categoryName">New Category Name:</label>
+
+                <input
+                    type="text"
+                    id="categoryName"
+                    placeholder="Enter category name"
+                    maxlength="100"
+                    required
+                >
+
+                <button type="submit">Add Category</button>
+            </form>
+
+            <h3>Available Categories</h3>
+
+            <div id="categoryList">
+                <p>Loading categories...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GUZO &copy; 2026 | Student Growth Record Platform</p>
+    </footer>
+
+    <script src="admin-dashboard.js"></script>
+
+</body>
+</html>

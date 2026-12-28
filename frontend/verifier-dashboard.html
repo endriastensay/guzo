@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUZO | Verifier Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>GUZO</h1>
+        <p>Verifier Dashboard</p>
+        <button id="logoutButton" type="button">Logout</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>Welcome, <span id="verifierName">Verifier</span>!</h2>
+            <p>Review and verify student activities.</p>
+        </section>
+
+        <section class="recent-activities">
+    <h2>Activities Awaiting Verification</h2>
+
+    <div id="pendingActivities">
+        <p class="empty-message">Loading activities...</p>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>GUZO &copy; 2026 | Student Growth Record Platform</p>
+    </footer>
+
+    <script src="verifier-dashboard.js"></script>
+</body>
+</html>
